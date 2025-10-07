@@ -3,7 +3,7 @@ import TodoItem from "./TodoItem";
 
 export default function TodoList({todos, onToggle, onDelete}) {
     if (todos.length === 0) {
-        return <p>Tambahkan tugas baru mu</p>
+        return;
     }
 
     return (

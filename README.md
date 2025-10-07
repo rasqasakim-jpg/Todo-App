@@ -2,8 +2,6 @@
 
 Ini adalah aplikasi daftar tugas (To-Do List) sederhana yang dibuat menggunakan React dan Vite. Aplikasi ini memungkinkan pengguna untuk menambah, menghapus, dan menandai tugas sebagai selesai, membantu Anda mengelola pekerjaan sehari-hari dengan lebih efisien.
 
-![Pratinjau Aplikasi To-Do](https://via.placeholder.com/700x400.png?text=Pratinjau+Aplikasi+Anda)
-*(**Catatan**: Ganti gambar di atas dengan screenshot aplikasi Anda yang sebenarnya)*
 
 ## ✨ Fitur Utama
 
